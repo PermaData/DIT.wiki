@@ -20,7 +20,7 @@ Below you will find an introduction to how to use DIT.
     * [Data existence verification](#data-existence-verification)
     * [Data characterization](#data-characterization)
     * [Date manipulation](#date-manipulation)
-    * [Text manipulation](#text manipulation)
+    * [Text manipulation](#text-manipulation)
         * [Relocation](#relocation)
         * [Replacement](#replacement)
         * [Removal](#removal)

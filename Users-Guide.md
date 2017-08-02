@@ -1,4 +1,4 @@
-# Welcome to the Data Integration Tool (DIT) User's Guide
+# Data Integration Tool (DIT) User's Guide
 Below you will find an introduction to how to use DIT.
 -------
 ### Table of Contents

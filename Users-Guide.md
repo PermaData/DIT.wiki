@@ -2,7 +2,7 @@
 Below you will find an introduction to how to use DIT.
 -------
 ### Table of Contents
-
+[[_TOC_]]
 * [Project overview](#markdown-header-project-overview)
     * [Important Links](#markdown-header-important-links)
 * [Getting Started](#markdown-header-getting-started)
@@ -10,6 +10,7 @@ Below you will find an introduction to how to use DIT.
     * [Usage Scenarios](#markdown-header-usage-scenarios)
 * [Widget Reference](#markdown-widget-reference)
     * [[Arithmetic|#markdown-arithmetic-widgets]]
+    * [[Arithmetic|arithmetic-widgets]]
     * [Numeric Replacement](#markdown-header-numeric-replacement-widgets)
         * [Open Range](#markdown-header-open-range-replacement)
         * [Single Value](#markdown-header-single-value-replacement)

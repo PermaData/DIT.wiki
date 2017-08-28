@@ -1,4 +1,6 @@
-[[https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_use_case.jpg|alt=GUI Use Cases]]
+![Package Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/package_diagram.jpeg)
+![Display Widget Info Sequence Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/display_widget_info_sequence_diagram.jpeg)
+![GUI Use Cases](https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_use_case.jpg)
 ![Create Flow Use Case](https://github.com/PermaData/DIT/blob/master/docs/architecture/create_use_case.jpg)
 ![Update Flow Use Case](https://github.com/PermaData/DIT/blob/master/docs/architecture/update_use_case.jpg)
 ![Run Flow Use Case](https://github.com/PermaData/DIT/blob/master/docs/architecture/run_use_case.jpg)

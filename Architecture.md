@@ -1,5 +1,4 @@
 ![Package Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/package_diagram.jpeg)
-![Display Widget Info Sequence Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/display_widget_info_sequence_diagram.jpeg)
 ![GUI Use Cases](https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_use_case.jpg)
 ![Create Flow Use Case](https://github.com/PermaData/DIT/blob/master/docs/architecture/create_use_case.jpg)
 ![Update Flow Use Case](https://github.com/PermaData/DIT/blob/master/docs/architecture/update_use_case.jpg)
@@ -7,3 +6,4 @@
 ![Create Flow GUI Mockup](https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_mockup_create.jpg)
 ![Update Flow GUI Mockup](https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_mockup_update.jpg)
 ![Run Flow GUI Mockup](https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_mockup_run.jpg)
+![Display Widget Info Sequence Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/display_widget_info_sequence_diagram.jpeg)

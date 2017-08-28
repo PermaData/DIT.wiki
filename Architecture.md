@@ -1,1 +1,1 @@
-![GUI Use Cases](https://raw.githubusercontent.com/PermaData/docs/architecture/gui_use_case.jpg )
+[[https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_use_case.jpg|alt=GUI Use Cases]]

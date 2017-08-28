@@ -1,0 +1,1 @@
+![GUI Use Cases](https://raw.githubusercontent.com/PermaData/docs/architecture/gui_use_case.jpg )

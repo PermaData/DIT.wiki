@@ -4,5 +4,5 @@
 ![Run Flow GUI Mockup](https://github.com/PermaData/DIT/blob/master/docs/architecture/gui_mockup_run.jpg)
 ![Package Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/package_diagram.jpeg)
 ![Display Widget Info Sequence Diagram](https://github.com/PermaData/DIT/blob/master/docs/architecture/display_widget_info_sequence_diagram.jpeg)
-![Flow Manager State Diagram](https://www.lucidchart.com/publicSegments/view/5323802e-7f2b-441f-87e2-d9ed47447da7/image.jpeg)
+![Flow Manager State Diagram](https://www.lucidchart.com/publicSegments/view/7f5da1d8-ffb3-4d8a-b596-d75bef5e373b/image.jpeg)
 ![Flow Manager Sequence Diagram](https://www.lucidchart.com/publicSegments/view/6e11b1ef-5124-4ff7-80c4-5232ebca6b93/image.jpeg)

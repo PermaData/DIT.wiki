@@ -44,13 +44,11 @@ DIT assumes it is being installed within a directory where you have read, write,
   - curl
   - unzip
 - Run the installation script:
-  `$ curl -L
-https://raw.githubusercontent.com/PermaData/DIT/widget_work/install_linux.sh
-|bash`
-  The result of this step should be a 'DIT-widget-work' directory
+  `$ curl -L https://raw.githubusercontent.com/PermaData/DIT/master/install_linux.sh |bash`
+  The result of this step should be a 'DIT' directory
 containing DIT.
 - To test the installation:
-  - `$ cd DIT-widget-work`
+  - `$ cd DIT`
   - `$ source env.sh`
   - `$ inv test`
 
